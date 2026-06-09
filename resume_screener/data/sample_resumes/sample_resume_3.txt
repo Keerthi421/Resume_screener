@@ -1,0 +1,39 @@
+Rahul Krishnan
+rahul.k@email.com | +1-555-0303 | linkedin.com/in/rahulkrishnan | github.com/rahulk
+
+Summary:
+Machine Learning Engineer with 4 years of experience in building ML pipelines and
+deploying models at scale. Strong Python background with expertise in deep learning
+and NLP.
+
+Experience:
+
+ML Engineer | AI Dynamics Corp | Aug 2021 – Present
+- Developed NLP models using PyTorch and Hugging Face Transformers
+- Built end-to-end ML pipelines with data preprocessing, training, and deployment
+- Deployed models using Docker containers on AWS SageMaker and EC2
+- Implemented real-time inference APIs using FastAPI
+- Optimized model performance achieving 25% improvement in accuracy
+- Used MLflow for experiment tracking and model versioning
+
+Data Scientist | AnalytiCore | Jun 2019 – Jul 2021
+- Built predictive models using scikit-learn, XGBoost, and LightGBM
+- Performed data analysis and visualization using Pandas, NumPy, and Matplotlib
+- Developed automated data pipelines using Python and SQL
+- Collaborated with product teams to define ML use cases
+- Presented findings to stakeholders using Tableau dashboards
+
+Skills:
+Python, PyTorch, TensorFlow, Scikit-learn, FastAPI, Docker, AWS (EC2, S3, SageMaker),
+Machine Learning, Deep Learning, NLP, Computer Vision, Pandas, NumPy, SQL, PostgreSQL,
+Git, Linux, MLflow, Hugging Face, XGBoost, Matplotlib, Tableau
+
+Education:
+Master of Science in Computer Science (specialization: AI/ML)
+Carnegie Mellon University — 2019
+
+Bachelor of Technology in Computer Science
+National Institute of Technology, Trichy — 2017
+
+Publications:
+- "Efficient Transformer Architectures for Low-Resource NLP" — ACL Workshop 2022

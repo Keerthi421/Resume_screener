@@ -1,0 +1,35 @@
+Arjun Mehta
+arjun.mehta@email.com | +1-555-0101 | linkedin.com/in/arjunmehta | github.com/arjunm
+
+Summary:
+Experienced Python developer with 6+ years building scalable web applications and data pipelines.
+Passionate about clean code, microservices, and cloud-native development.
+
+Experience:
+
+Senior Software Engineer | DataFlow Systems | Jan 2021 – Present
+- Developed and maintained RESTful APIs using FastAPI serving 50K+ daily requests
+- Designed microservices architecture reducing system latency by 40%
+- Deployed applications on AWS using Docker and ECS with CI/CD via GitHub Actions
+- Implemented data pipelines using Apache Airflow and PostgreSQL
+- Collaborated with cross-functional teams in Agile/Scrum environment
+
+Software Engineer | CodeCraft Labs | Mar 2018 – Dec 2020
+- Built web applications using Django and Django REST Framework
+- Managed PostgreSQL databases and Redis caching layers
+- Wrote comprehensive unit and integration tests with pytest
+- Implemented background task processing with Celery and RabbitMQ
+- Participated in code reviews and mentored junior developers
+
+Skills:
+Python, FastAPI, Django, PostgreSQL, Redis, Docker, AWS (EC2, S3, Lambda),
+Git, GitHub Actions, REST APIs, Microservices, Celery, RabbitMQ, Airflow,
+Linux, Agile, Scrum, pytest, SQL
+
+Education:
+Bachelor of Technology in Computer Science
+Indian Institute of Technology, Bombay — 2017
+
+Certifications:
+- AWS Certified Solutions Architect – Associate
+- Python Professional Certificate (Coursera)

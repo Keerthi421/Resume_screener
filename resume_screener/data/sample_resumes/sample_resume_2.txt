@@ -1,0 +1,33 @@
+Priya Sharma
+priya.sharma@email.com | +1-555-0202 | linkedin.com/in/priyasharma
+
+Summary:
+Full-stack developer with 3 years of experience. Skilled in Python and JavaScript with
+a growing interest in machine learning and cloud technologies.
+
+Experience:
+
+Software Developer | WebNova Solutions | Jun 2021 – Present
+- Built and maintained web applications using Django and React
+- Developed REST APIs consumed by mobile and web clients
+- Implemented user authentication and authorization systems
+- Managed MySQL databases and wrote complex SQL queries
+- Deployed applications on Heroku and basic AWS EC2 instances
+
+Junior Developer | TechStart Inc. | Jan 2020 – May 2021
+- Assisted in developing Python scripts for data processing
+- Created frontend components using React and Bootstrap
+- Participated in daily standups and sprint planning (Scrum)
+- Fixed bugs and improved application performance
+
+Skills:
+Python, Django, React, JavaScript, MySQL, HTML, CSS, Git, Heroku,
+REST APIs, SQL, Bootstrap, Linux, Agile, Communication
+
+Education:
+Bachelor of Engineering in Information Technology
+University of Pune — 2019
+
+Projects:
+- E-commerce Platform: Built a full-stack e-commerce site using Django and React
+- Chat Application: Real-time chat app using WebSockets and Django Channels

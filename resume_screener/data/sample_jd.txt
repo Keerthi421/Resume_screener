@@ -1,0 +1,37 @@
+Senior Python Developer
+
+Company: TechVision Inc.
+Location: Remote / Hybrid (San Francisco, CA)
+Department: Engineering
+
+About the Role:
+We are looking for an experienced Python Developer to join our engineering team and help build scalable backend services and data pipelines.
+
+Requirements:
+- 5+ years of experience with Python development
+- Strong experience with Django or FastAPI web frameworks
+- Experience with Docker containerization and Kubernetes orchestration
+- Familiarity with AWS services (EC2, S3, Lambda, RDS)
+- Experience with PostgreSQL and Redis databases
+- Knowledge of CI/CD pipelines using GitHub Actions or Jenkins
+- Experience with Git version control
+- Experience with machine learning frameworks (TensorFlow or PyTorch) is a plus
+- Strong understanding of REST APIs and microservices architecture
+- Experience with Agile/Scrum methodologies
+- Excellent communication and teamwork skills
+
+Nice to Have:
+- Experience with React or Angular frontend frameworks
+- Knowledge of GraphQL
+- Experience with Kafka or RabbitMQ message brokers
+- Contributions to open source projects
+- Experience with Terraform for infrastructure as code
+
+Education:
+- Bachelor's degree in Computer Science, Engineering, or related field
+
+What We Offer:
+- Competitive salary and equity
+- Flexible remote work policy
+- Learning and development budget
+- Health, dental, and vision insurance
